@@ -33,5 +33,6 @@ Ukhanyiso guides a learner from matric marks to campus: an APS calculator that s
 - [[Team-Roles]]: who does what, slide ownership and backend modules
 - [[Iteration-0-Foundation]], [[Iteration-1-Preparation]], [[Iteration-2-Hackathon-Build]], [[Iteration-3-Submit]]: the task plan
 - [[Submission-Checklist]]: what to hand in, the 90-second video, and what to cut if we fall behind
+- [[Criteria-map]]: It shows, for each of the 7 judging criteria
 
 Tasks are tracked on the GitHub Projects board for this repo, with one issue per person per iteration.
