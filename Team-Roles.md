@@ -4,11 +4,11 @@ The 10-slide PDF is split two slides per person, so everyone writes up work they
 
 | Person | Slides |
 | --- | --- |
-| Lolo | 1 (Problem and impact), 9 (Business model and sustainability) |
+| Lorraine | 1 (Problem and impact), 9 (Business model and sustainability) |
 | Nana | 2 (User journey story), 3 (Qualify Checker) |
 | Thembani | 4 (Funding Tracker), 6 (Creativity, market and roadmap) |
-| Conny | 5 (Intelligence), 8 (Security and SSDLC in practice) |
-| Xholly | 7 (Architecture), 10 (Demo details: link, demo account, video link, team) |
+| kwena | 5 (Intelligence), 8 (Security and SSDLC in practice) |
+| Nhlanhla | 7 (Architecture), 10 (Demo details: link, demo account, video link, team) |
 
 ## Backend modules
 
