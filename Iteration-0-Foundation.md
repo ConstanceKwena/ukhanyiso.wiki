@@ -1,4 +1,4 @@
-## Iteration 0: Foundation (Thu 15 to Sun 18 Oct)
+## Iteration 0: Foundation (Thu 15 to Sat 17 Oct)
 
 Goal: repo, dev flow, plans and fake-data screens, with no core logic yet. Exit gate: hello-world deployed, API contract agreed, rules written, source sheet started.
 
