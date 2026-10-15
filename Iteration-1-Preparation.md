@@ -1,7 +1,7 @@
 
 ## Iteration 1: Preparation (Sun 18 to Tue 20 Oct)
 
-Goal: be ready to plug everything together at kickoff; if organisers confirm early coding is fine, pull the module builds forward into this iteration. Needs from Iteration 0: contract, deployed skeleton, rules, table design. Exit gate: every person can run the app, the UI is complete on fake data, data and test cases are ready. On Thu 22 evening, everyone clones the repo and runs it, and each person re-checks one-fifth of the source sheet against official sites.
+Goal: be ready to plug everything together at kickoff; if organisers confirm early coding is fine, pull the module builds forward into this iteration. Needs from Iteration 0: contract, deployed skeleton, rules, table design. Exit gate: every person can run the app, the UI is complete on fake data, data and test cases are ready. On Tue 20 evening, everyone clones the repo and runs it, and each person re-checks one-fifth of the source sheet against official sites.
 
 | Person | Main role | Main tasks | Backend module task |
 | --- | --- | --- | --- |
