@@ -1,4 +1,4 @@
-## Iteration 2: Hackathon build (Fri 23 to Sat 24 Oct)
+## Iteration 2: Hackathon build (Wed 21 to Fri 23 Oct)
 
 Goal: the full journey works on the hosted app and mentors see it. Everyone attends kickoff (Fri 10:00) and the Day 2 war room. Needs from Iteration 1: screens, loaded data, test cases, module skeletons, deployed host. Exit gate: marks to courses to checklist works on the hosted link, with features frozen Sat 21:00.
 
