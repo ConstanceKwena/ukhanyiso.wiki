@@ -19,9 +19,9 @@ Video outline (90 seconds at most):
 
 Each iteration hands specific outputs to the next, so nobody waits on a vague "it's done".
 
-- Conny and Nana's APS and matching rules (Iteration 0) become the calculator and matching code (Iteration 2).
+- Kwena and Nana's APS and matching rules (Iteration 0) become the calculator and matching code (Iteration 2).
 - Thembani's five hand-calculated test cases (Iteration 1) prove the calculator is right.
-- Nana's security test cases (Iteration 1) become Thembani's test run (Iteration 2) and Lolo's final retest (Iteration 3).
+- Nana's security test cases (Iteration 1) become Thembani's test run (Iteration 2) and Lorraine's final retest (Iteration 3).
 - Everyone's two slides are written from work they did, so the deck mostly assembles itself.
 
 If the team falls behind, drop the saved checklist and the near-miss suggestions first. Protect the APS calculator, course matching and the hosted link: a working hosted core beats a half-finished full journey.
