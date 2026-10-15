@@ -1,6 +1,6 @@
-## Iteration 3: Test, polish and submit (Sun 25 to Mon 26 Oct)
+## Iteration 3: Test, polish and submit (Sat 24 to Sun 25 Oct)
 
-Goal: submit by Mon 26 Oct 12:00, leaving the afternoon as buffer before the 23:59 deadline. Mentor support ends when the hackathon ends on Sunday at 17:00, so ask last questions before then. Needs from Iteration 2: frozen hosted app, security log, demo script.
+Goal: submit by Sun 25 Oct 12:00, leaving the afternoon as buffer before the 23:59 deadline. Mentor support ends when the hackathon ends on Sunday at 17:00, so ask last questions before then. Needs from Iteration 2: frozen hosted app, security log, demo script.
 
 | Person | Main role | Main tasks | Backend module task |
 | --- | --- | --- | --- |
