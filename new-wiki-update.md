@@ -1,1 +1,0 @@
-Updating the new to match the rules of the hackathon

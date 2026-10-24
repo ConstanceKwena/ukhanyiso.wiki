@@ -16,10 +16,19 @@ Everyone owns one backend module for the whole week, so no one person carries th
 
 | Person | Module |
 | --- | --- |
-| Lolo | Validation, errors and spam limiting |
-| Xholly | Skeleton, config and deployment |
-| Conny | APS calculator and likelihood labels |
+| Lorraine | Validation, errors and spam limiting |
+| Nhlanhla | Skeleton, config and deployment |
+| Kwena | APS calculator and likelihood labels |
 | Nana | Course matching, near-miss suggestions and database access |
 | Thembani | Bursaries and checklist |
 
 The main role rotates each iteration (Team Lead, Backend Lead, Security, Data, Frontend). The Backend Lead for that iteration reviews backend pull requests and keeps the API contract current.
+
+## Added during the hackathon window
+
+| Module | Owner |
+|---|---|
+| Target plan (`/api/plan`) | To be confirmed by the team |
+| WhatsApp bot (`/webhook/whatsapp`) and health check | To be confirmed by the team |
+
+Names above replace the old nicknames (Lolo, Xholly, Conny), matched to each person's module task in the iteration pages. Fix any that are wrong.

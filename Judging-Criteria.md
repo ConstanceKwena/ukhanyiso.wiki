@@ -1,22 +1,24 @@
 ## Judging criteria, mapped to what we show
 
-Each of the 7 criteria (scored 0 to 10) has one thing we show and one owner.
+Each of the 7 criteria (scored 0 to 10) has one thing we show and one owner. Owners use real names; see [[Criteria-map]] for evidence and status.
 
 | Criterion | What we show | Owner |
 | --- | --- | --- |
-| Product | Working APS check, courses and funding checklist, hosted | Xholly |
-| Creativity | The full journey from APS to graduation, built for low data | Thembani |
-| Usability | Three-step flow, mobile-first, tested with real learners | Nana |
-| Sustainability | Revenue streams, cost plan, roadmap | Lolo |
-| Impact | Fewer than 40% of matrics access higher education; township and rural focus | Lolo |
-| Presentation | Tight 10-slide deck and 90-second video | Nana |
-| Intelligence | Likelihood labels, near-miss suggestions, deadline urgency | Conny |
-
+| Product | Working end to end: marks, courses, target plan, funding, checklist; hosted and testable | Nhlanhla |
+| Creativity | Source-checked, closing-date-aware results; honest near-miss advice; reachable by WhatsApp for low data | Thembani |
+| Usability | Short guided flow, mobile-first, tested with real learners | Nana |
+| Sustainability | Revenue streams, cost plan (in rand), roadmap | Lorraine |
+| Impact | Access to higher education; cite the statistic with its source and year; township and rural focus | Lorraine |
+| Presentation | Tight 10-slide deck and the pitch video | Nana |
+| Intelligence | Target plan, likelihood labels, near-miss suggestions | Kwena |
 
 ## Intelligence feature
 
-The Intelligence criterion rewards an app that thinks, and simple rules are enough; no machine learning is needed. Present it honestly as rule-based analysis of the learner's own data.
+The Intelligence criterion asks whether the app can think, forecast and predict from the user's data. Simple rules are enough; present it honestly as **rule-based, not machine learning**.
 
-- **Likelihood label:** each course is marked Safe, Possible or Stretch, based on how far the learner's APS sits above or below the requirement.
-- **Near-miss suggestions:** for example, "Raise Maths by 8% to unlock these 3 courses."
-- **Deadline urgency ranking:** closing dates are sorted by risk, given which documents the learner has not yet ticked.
+- **Target plan (new in the hackathon):** for a course the learner just missed that is still open, the app works out the smallest mark improvements that would meet the listed minimum, and ranks plans by effort and closing date.
+- **Likelihood label:** each course is marked Likely, Possible or Unlikely, based on how far the learner's APS sits above or below the requirement.
+- **Near-miss suggestions:** for example, "Your APS is 25 and this course needs 27. You are 2 points short."
+- **Closing-date status:** Open, Closing soon or Closed on every course and bursary.
+
+Not built, so do not claim it: ranking deadlines by which documents the learner has not yet ticked.

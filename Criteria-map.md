@@ -2,26 +2,27 @@
 
 Each of the 7 criteria is scored 0 to 10. Full details are on [Judging-Criteria](Judging-Criteria).
 
-| Criterion | What we show | Evidence for judges | Owner | Status |
+| Criterion | What we show | Evidence for judges | Owner | Status (24 Oct) |
 |---|---|---|---|---|
-| Product | Working APS check, courses, funding checklist, hosted | Live URL, demo account, 90s video of the full flow | Xholly | Not started |
-| Creativity | Full journey from APS to graduation, built for low data | Journey slide, page-weight figure from dev tools | Thembani | Not started |
-| Usability | Three-step flow, mobile-first | Screenshots at 360px, test notes from learners | Nana | Not started |
-| Sustainability | Revenue streams, cost plan, roadmap | Lean Business Canvas, one cost and revenue slide | Lolo | Not started |
-| Impact | Township and rural focus | Cited statistic with source and year, target-user slide | Lolo | Not started |
-| Presentation | 10-slide deck, 90s video | PDF deck, video link on slides | Nana | Not started |
-| Intelligence | Likelihood labels, near-miss suggestions, deadline urgency | Demo of each feature, rules written in plain words | Conny | Not started |
+| Product | Working end to end, hosted | Live URL, demo account, pitch video of the full flow | Nhlanhla | Built. Confirm the live URL from a phone; decide always-on hosting |
+| Creativity | Source trail, closing-date awareness, near-miss advice, WhatsApp access | Journey slide, source sheet, page-weight figure from dev tools | Thembani | Built. Page-weight figure still to capture |
+| Usability | Short guided flow, mobile-first | Screenshots at 360px, notes from 3 to 5 matriculants (Sun morning) | Nana | Built. Learner testing Sunday |
+| Sustainability | Revenue streams, cost plan in rand, roadmap | `docs/business-model.md`, Lean Business Canvas, one cost and revenue slide | Lorraine | Drafted (estimates). Team must agree prices, then update the Canvas |
+| Impact | Learners with no access to campus information; township and rural focus | Cited statistic with source and year, target-user slide | Lorraine | Statistic needs a verified source |
+| Presentation | 10-slide deck, 20s pitch video | PDF deck, video link on slides | Nana | Slides for User Journey, Architecture and Demo details to add; video due Sat 12:00 |
+| Intelligence | Target plan, likelihood labels, near-miss suggestions | Demo of each, rules in `docs/matching-rules.md` | Kwena | Built (rule-based) |
 
 ## Intelligence (rule-based, no machine learning)
 
-- **Likelihood label:** Safe, Possible or Stretch, based on APS against the requirement.
-- **Near-miss suggestions:** e.g. "Raise Maths by 8% to unlock these 3 courses."
-- **Deadline urgency:** closing dates ranked by risk, given documents not yet ticked.
+- **Target plan:** smallest mark improvements to reach a course just missed, ranked by effort and closing date (`POST /api/plan`).
+- **Likelihood label:** Likely, Possible or Unlikely, based on APS against the requirement.
+- **Near-miss suggestions:** what closes the gap, in plain words.
+- **Closing-date status:** Open, Closing soon or Closed.
 
 ## Open items
 
-- Replace owner nicknames with real names.
-- Add the source and year for the Impact statistic.
-- Confirm whether learner testing will happen before 26 Oct.
+- Add the source and year for the Impact statistic (the 800k and 40% figures on the old checklist are unsourced; verify or drop them).
+- Confirm learner testing happens Sun 25 Oct morning and record what they said.
+- Agree the rand prices in `docs/business-model.md`.
 
-Last updated: 15 Oct 2026
+Last updated: 24 Oct 2026

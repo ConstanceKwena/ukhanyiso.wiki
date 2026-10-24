@@ -9,3 +9,5 @@ Goal: the full journey works on the hosted app and mentors see it. Everyone atte
 | Kwena | Team Lead | Lead the team in the war room. Track the board and assign findings. Freeze features Sat 21:00. Write the demo script. | Build the APS calculator and likelihood labels. |
 | Nana | Backend Lead | Integrate all modules with the database. Review pull requests. | Build matching and near-miss suggestions. |
 | Thembani | Security | Run every test on the hosted app. Log findings with owners and retest. Use HELP ME to ask mentors for a security review. | Build the bursary and checklist endpoints. |
+
+**Status: complete.** Added during the build: target plan (`/api/plan`), WhatsApp bot, `/healthz` health check, business figures (`docs/business-model.md`). Likelihood labels are Likely, Possible and Unlikely (not Safe, Possible, Stretch).

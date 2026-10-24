@@ -11,3 +11,4 @@ Goal: be ready to plug everything together at kickoff; if organisers confirm ear
 | Nana | Security | Write all security test cases before the code exists (injection, validation, role access, spam). Check every data row has an official source. | Prepare the matching module skeleton and database access. |
 | Thembani | Data | Load verified data. Write five hand-calculated test cases (marks, expected APS, expected courses). Collect 5 to 8 bursaries with documents and closing dates. | Prepare the bursary endpoint skeleton. |
 
+**Status: complete.** Changes since this plan was written: the **90-second storyboard** and the **roadmap mock-ups** are retired. The hackathon requires a 20-second pitch video, and the brief forbids mock-ups, so the Survival Hub stays on one "future" slide only and the WhatsApp bot is real code (`docs/whatsapp-setup.md`). The slide outline became the 10-slide split in [[Team-Roles]].

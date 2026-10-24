@@ -9,3 +9,5 @@ Goal: repo, dev flow, plans and fake-data screens, with no core logic yet. Exit 
 | Kwena | Security | Set up .gitignore, sample env file, secret scanning and dependency alerts. Turn the SSDLC into a pass/fail checklist and paste in the corrected Security Testing section. Decide how the demo account avoids real learner data. | With Nana, write the APS rules and likelihood-label rules in plain words. |
 | Nana | Data | Design the tables. Pick 3 to 4 institutions and 10 to 15 courses. Start the source sheet (APS, subjects, closing date, official link, date checked). | Write the matching rules and the near-miss rule. |
 | Thembani | Frontend | Sketch the screens. Create folders and base styling. Build mobile-first screens with fake data matching the contract. | List the bursary and checklist endpoints and the documents each bursary needs. |
+
+**Status: complete.** Changes since this plan was written: the database is H2, not SQLite (see [[Home]]); the "ask organisers the early-coding question" task is answered (UI and dev set-up only, so core features count as in-window work).
